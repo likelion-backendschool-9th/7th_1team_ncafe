@@ -1,0 +1,2 @@
+frontend/app/**/_data/** -linguist-detectable
+frontend/app/**/_components/*.tsx -linguist-detectable
